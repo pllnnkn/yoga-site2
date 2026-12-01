@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "title": "Абонемент 8 занятий",
+    "vendor_code": "YOGA-008",
+    "description": "Любые направления: горячая йога, стретчинг. Срок действия 1 месяц",
+    "price": 6400,
+    "img": "img1/woman1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Абонемент 12 занятий",
+    "vendor_code": "YOGA-012",
+    "description": "Максимальная выгода. Срок действия 2 месяца",
+    "price": 9000,
+    "img": "img1/woman2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Разовое занятие",
+    "vendor_code": "YOGA-001",
+    "description": "Пробное посещение. Горячая йога 26 (90 минут)",
+    "price": 900,
+    "img": "img1/woman3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Коврик для йоги",
+    "vendor_code": "SHOP-MAT-01",
+    "description": "Нескользящий коврик 6 мм, темно-зеленый",
+    "price": 2500,
+    "img": "img1/carpet.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Блок для йоги",
+    "vendor_code": "SHOP-BLOCK-01",
+    "description": "Пробковый блок для усложнения асан",
+    "price": 700,
+    "img": "img1/blocks.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Ремень для стретчинга",
+    "vendor_code": "SHOP-STRAP-01",
+    "description": "Хлопковый ремень 2.5 метра для безопасной растяжки",
+    "price": 500,
+    "img": "img1/rubber.jpg"
+  },
+    {
+    "id": "7",
+    "title": "Полотенце для горячей йоги",
+    "vendor_code": "SHOP-TOWEL-01",
+    "description": "Микрофибра, отлично впитывает влагу",
+    "price": 1200,
+    "img": "img1/towel.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Чайный сбор 'Дзен'",
+    "vendor_code": "SHOP-TEA-01",
+    "description": "Травяной чай для расслабления после интенсивной практики",
+    "price": 450,
+    "img": "img1/tea.jpg"
+  }
+]
