@@ -42,10 +42,14 @@
                             <label for="clientName" class="form-label">Имя клиента:</label>
                             <input type="text" class="form-control" id="clientName" name="client_name" value="Гость" required>
                         </div>
-
                         <div class="mb-3">
-                            <label for="lessonCount" class="form-label">Количество занятий:</label>
-                            <input type="number" class="form-control" id="lessonCount" name="lessons_amount" min="1" max="50" value="8" required>
+                            <label for="age" class="form-label">Возраст:</label>
+                            <input type="number" class="form-control" id="age" name="age" min="14" max="80" value="19" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="product" class="form-label">Товар:</label>
+                            <select class="form-select" id="product" name="product" required></select>
+                            <div class="form-text" id="productPrice"></div>
                         </div>
 
                         <div class="mb-3">
@@ -63,28 +67,7 @@
                                 <label class="form-check-label" for="type_pilates">Пилатес</label>
                             </div>
                         </div>
-
-                        <div class="mb-3">
-                            <label for="startDate" class="form-label">Дата начала:</label>
-                            <input type="date" class="form-control" id="startDate" name="start_date" value="2026-12-02">
-                        </div>
-
-                        <div class="mb-3">
-                            <label class="form-label d-block">Дополнительные услуги:</label>
-                            <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="checkbox" name="extras[]" id="extra_mat" value="Аренда коврика" checked>
-                                <label class="form-check-label" for="extra_mat">Аренда коврика</label>
-                            </div>
-                            <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="checkbox" name="extras[]" id="extra_locker" value="Аренда шкафчика">
-                                <label class="form-check-label" for="extra_locker">Аренда шкафчика</label>
-                            </div>
-                            <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="checkbox" name="extras[]" id="extra_towel" value="Аренда полотенца">
-                                <label class="form-check-label" for="extra_towel">Аренда полотенца</label>
-                            </div>
-                        </div>
-
+                        
                         <div class="mt-4">
                             <button type="reset" class="btn btn-outline-secondary me-2">Обновить</button>
                             <button type="submit" class="btn btn-primary">Отправить</button>
@@ -96,9 +79,7 @@
     <h5 class="mb-1">Warm Lotus</h5>
     <p class="small text-black-50 mb-0">© 2026 Студия горячей йоги и растяжки</p>
 </footer>
-
-
-
     </div> 
+    <script src="js/form.js"></script>
 </body>
 </html>
