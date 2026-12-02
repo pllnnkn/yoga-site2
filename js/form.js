@@ -5,7 +5,7 @@ fetch('json/shop.json')
     const priceInfo = document.querySelector('#productPrice');
 
     select.innerHTML = products
-      .map(p => `<option value="${p.title}">${p.title} (арт.${p.vendor_code})</option>`)
+      .map(p => `<option value="${p.title}">${p.title}</option>`)
       .join('');
 
     function showPrice() {
@@ -14,7 +14,7 @@ fetch('json/shop.json')
     }
 
     select.addEventListener('change', showPrice);
-    
+
     showPrice();
   })
   .catch(error => console.error("Не удалось загрузить товары:", error));
