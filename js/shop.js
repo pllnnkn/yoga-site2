@@ -1,6 +1,8 @@
 function sort() {
     let price = document.getElementById("price");
     let title = document.getElementById("title");
+
+
     
     
     document.getElementById('node_for_insert').innerHTML = '';
@@ -56,10 +58,11 @@ async function getResponce() {
             <h5 class="card-title">${content_filter[key].title}</h5>
             <p class="card-text">${content_filter[key].description}. Цена ${content_filter[key].price} р.</p>
             <input type="hidden" name="vendor_code" value="${content_filter[key].vendor_code}">
-            <p class="card-text">Заказать <input class="w-25" type="checkbox" name="check" value="0" onClick='this.value = this.checked ? 1 : 0'></p>
+            <p class="card-text">Заказать <input class="w-25" type="checkbox" name="check" value="0" data-price="${content_filter[key].price}" onClick='this.value = this.checked ? 1 : 0;${content_filter[key].price}'></p>
         </li>
         `;
     }
+    updateTotal();
 }
 
 
@@ -97,11 +100,21 @@ async function getResponce1() {
             <h5 class="card-title">${content_filter[key].title}</h5>
             <p class="card-text">${content_filter[key].description}. Цена ${content_filter[key].price} р.</p>
             <input type="hidden" name="vendor_code" value="${content_filter[key].vendor_code}">
-            <p class="card-text">Заказать <input class="w-25" type="checkbox" name="check" value="0" onClick='this.value = this.checked ? 1 : 0'></p>
+            <p class="card-text">Заказать <input class="w-25" type="checkbox" name="check" value="0" data-price="${content_filter[key].price}" onClick='this.value = this.checked ? 1 : 0'></p>
         </li>
         `;
     }
 }
+
+function updateTotal() {
+    let sum = 0;
+    document.querySelectorAll('#node_for_insert input[type="checkbox"]:checked').forEach(box => {
+        sum += Number(box.dataset.price);
+    });
+    document.getElementById('total').textContent = sum;
+}
+
+document.getElementById('node_for_insert').addEventListener('change', updateTotal);
 
 
 
