@@ -16,6 +16,14 @@ function sort() {
     }
 }
 
+function updateTotal() {
+    let sum = 0;
+    document.querySelectorAll('#node_for_insert input[type="checkbox"]:checked').forEach(box => {
+        sum += Number(box.dataset.price);
+    });
+    document.getElementById('total').textContent = sum;
+}
+
 function search() {
     let price = document.getElementById("price");
     let title = document.getElementById("title");
@@ -104,14 +112,7 @@ async function getResponce1() {
         </li>
         `;
     }
-}
-
-function updateTotal() {
-    let sum = 0;
-    document.querySelectorAll('#node_for_insert input[type="checkbox"]:checked').forEach(box => {
-        sum += Number(box.dataset.price);
-    });
-    document.getElementById('total').textContent = sum;
+    updateTotal();
 }
 
 document.getElementById('node_for_insert').addEventListener('change', updateTotal);
